@@ -1,0 +1,27 @@
+# Foundry build artefacts
+cache/
+out/
+broadcast/
+forge-cache/
+
+# Dependencies are vendored so a fresh clone builds and tests without extra steps.
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local files
+*.log
+install-chainlink.log
+npm-install.log
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Local archives
+*.zip

@@ -1,0 +1,11 @@
+# Keep line endings stable on Windows and Linux so a fresh clone builds the same.
+* text=auto eol=lf
+
+*.sol text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+
+# Vendored dependencies keep their original bytes.
+lib/ -text
